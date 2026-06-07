@@ -1,0 +1,24 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": " Visual-Studio-2022-ninja-base",
+            "description": "Базовый пресет для Ninja",
+            "hidden": true,
+            "generator": "Ninja",
+            "architecture": "x64",
+            "cacheVariables": {
+                "CMAKE_PREFIX_PATH": "D:/Qt.6/6.10.3/msvc2022_64"
+            }
+        },
+        {
+            "name": " Visual-Studio-2022-ninja-x64-Release",
+            "displayName": "Ninja x64 Release",
+            "inherits": " Visual-Studio-2022-ninja-base",
+            "binaryDir": "B:/quick-creator-utils-r",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release"
+            }
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "Id" : "quick_creator_utils",
+    "Name" : "Quick_creator_utils",
+    "Version" : "0.0.1",
+    "CompatVersion" : "0.0.1",
+    "Vendor" : "МояКомпания",
+    "VendorId" : "моякомпания",
+    "Copyright" : "(C) МояКомпания",
+    "License" : "Краткая информация о лицензии",
+    "Description" : "Краткое описание модуля",
+    "Url" : "fg",
+    "DocumentationUrl" : "",
+    ${IDE_PLUGIN_DEPENDENCIES}
+}
